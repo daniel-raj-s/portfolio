@@ -38,6 +38,7 @@ This repository hosts the source code for my personal portfolio website, enginee
 | Blueprint / Repository | Technology Stack | Key Business Value |
 |---|---|---|
 | [**playwright-trace-analysis-pipeline**](https://github.com/daniel-raj-s/playwright-trace-analysis-pipeline) | Playwright Trace API, Claude Opus 5.5 / GPT-6, Bedrock, GHA | Autonomous AI failure triage, 3-layer trace extraction, zero-token deduplication, cutting on-call TTR from 2 hours to 20 minutes. |
+| [**agentic-eval**](https://github.com/daniel-raj-s/agentic-eval) | DeepEval, Promptfoo, Python 3.13, Node 24, GitHub Actions | End-to-end evaluation harness and blocking CI/CD merge gate for tool-calling agents with semantic metrics and OWASP red-teaming. |
 | [**playwright-enterprise-architecture-blueprint**](https://github.com/daniel-raj-s/playwright-enterprise-architecture-blueprint) | TypeScript, Playwright, Multi-stage Docker, Allure, Slack | Highly parallelized zero-flake E2E suite cutting runtime by 80%, plus 15-min cron synthetic health monitoring. |
 | [**visual-regression**](https://github.com/daniel-raj-s/visual-regression) | Playwright, Pixelmatch, Dynamic Element Masking | Cross-browser & multi-viewport layout validation, dynamic element masking, and animation freezing for zero false positives. |
 | [**network-interception**](https://github.com/daniel-raj-s/network-interception) | Playwright Route API, Fault Injection, JSON Schema | Decouples E2E tests from databases & flaky 3rd-party APIs, boosting execution speed to sub-second runs and testing client error resilience. |

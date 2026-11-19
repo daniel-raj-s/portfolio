@@ -441,7 +441,7 @@ function initTerminal() {
     skills: () => `
 <div class="t-block">
   <span class="t-highlight">Technical Arsenal:</span><br>
-  • <strong>Agentic AI:</strong> Claude Opus 5.5, GPT-6, Claude Code/Skills, AWS Bedrock, Multi-Model RCA, Playwright MCP, Local LLMs<br>
+  • <strong>Agentic AI & Evals:</strong> DeepEval, Promptfoo, AI Quality Gates, Claude Opus 5.5, GPT-6, Claude Code/Skills, AWS Bedrock, Multi-Model RCA, Playwright MCP<br>
   • <strong>Test Automation:</strong> Playwright (TS/Python), Selenium (Java), Cucumber BDD, Rest Assured, Appium, a11y (axe-core)<br>
   • <strong>Observability:</strong> SLO burn rates, error budgets, quality scoring, Allure, Slack Block Kit<br>
   • <strong>CI/CD & Cloud:</strong> GitHub Actions, GitLab CI/CD, Jenkins, Docker, AWS (EC2/S3), SonarQube<br>
@@ -463,6 +463,7 @@ function initTerminal() {
 <div class="t-block">
   <span class="t-highlight">Open Source Blueprints (GitHub: daniel-raj-s):</span><br>
   • <strong>playwright-trace-analysis-pipeline</strong>: Multi-model AI root-cause diagnosis & 0-token dedup<br>
+  • <strong>agentic-eval</strong>: DeepEval + Promptfoo semantic metrics & blocking CI quality gate<br>
   • <strong>playwright-enterprise-architecture-blueprint</strong>: Parallelized E2E + 15-min cron synthetics<br>
   • <strong>visual-regression</strong>: Cross-device pixelmatch with dynamic locator masking<br>
   • <strong>network-interception</strong>: Backend API stubbing, client error injection & schema validation<br>
