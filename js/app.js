@@ -215,6 +215,7 @@ function initSimulator() {
 function runSimulation() {
   if (isRunningSim) return;
   isRunningSim = true;
+  trackEvent('simulator-run', { scenario: currentScenarioKey });
   const stages = document.querySelectorAll('.stage-step');
   const outputEl = document.getElementById('sim-output-body');
   const runBtn = document.getElementById('run-sim-btn');
@@ -481,6 +482,7 @@ function initTerminal() {
   • <strong>Honors:</strong> Won "Best Automation Hack" (Octillion 2024)
 </div>`,
     resume: () => {
+      trackEvent('resume-download', { source: 'cli' });
       window.open('resume/Daniel_Raj_S_SDET_Resume.pdf', '_blank');
       return `<div class="t-block t-success">✓ Initiating download for Daniel_Raj_S_SDET_Resume.pdf...</div>`;
     },
@@ -524,6 +526,7 @@ function initTerminal() {
 
     const key = cmdStr.toLowerCase();
     if (COMMANDS[key]) {
+      trackEvent('cli-command', { command: key });
       const res = COMMANDS[key]();
       if (res) {
         const out = document.createElement('div');
@@ -605,5 +608,14 @@ function initLiveClock() {
 
   updateClock();
   setInterval(updateClock, 1000);
+}
+
+/* ==========================================================================
+   8. Analytics Helper (Umami Cloud)
+   ========================================================================== */
+function trackEvent(name, data) {
+  if (window.umami && typeof window.umami.track === 'function') {
+    window.umami.track(name, data);
+  }
 }
 

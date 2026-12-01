@@ -29,6 +29,9 @@
 
   <!-- Custom Modern Stylesheet -->
   <link rel="stylesheet" href="css/modern.css?v=20261112b">
+
+  <!-- Umami Analytics (Cookie-less) -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="2374682d-c647-4473-a39b-96b4db6a52b8"></script>
 </head>
 <body>
 
@@ -53,7 +56,7 @@
       </ul>
 
       <div class="nav-actions">
-        <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf">
+        <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf" data-umami-event="resume-download" data-umami-event-source="navbar">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
           <span>Resume</span>
         </a>
@@ -84,7 +87,7 @@
     <a href="#skills" class="nav-link">Skills</a>
     <a href="#terminal" class="nav-link">Terminal</a>
     <a href="#contact" class="nav-link">Contact</a>
-    <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf" style="text-align: center; justify-content: center; margin-top: 0.5rem;">Download Resume</a>
+    <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf" data-umami-event="resume-download" data-umami-event-source="mobile-menu" style="text-align: center; justify-content: center; margin-top: 0.5rem;">Download Resume</a>
   </div>
 
   <!-- ========================================================================
@@ -125,7 +128,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16.5 9.4 7.55 4.24a1.78 1.78 0 0 0-2.5 1.55v12.42a1.78 1.78 0 0 0 2.5 1.55L16.5 14.6a1.78 1.78 0 0 0 0-3.2z"></path></svg>
             <span>Explore Blueprints</span>
           </a>
-          <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-secondary">
+          <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-secondary" data-umami-event="resume-download" data-umami-event-source="hero">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
             <span>ATS Resume PDF</span>
           </a>
@@ -1058,7 +1061,7 @@
         </div>
 
         <div class="resume-actions">
-          <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf">
+          <a href="resume/Daniel_Raj_S_SDET_Resume.pdf" target="_blank" class="btn-primary" download="Daniel_Raj_S_SDET_Resume.pdf" data-umami-event="resume-download" data-umami-event-source="banner">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
             <span>Download ATS Resume (PDF)</span>
           </a>
@@ -1189,10 +1192,13 @@
   </section>
 
   <!-- Interactive Script -->
-  <script src="js/app.js?v=20261119"></script>
+  <script src="js/app.js?v=20261201"></script>
   <script>
     function handleContactSubmit(e) {
       e.preventDefault();
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('contact-submit');
+      }
       const name = document.getElementById('contact-name').value;
       const subject = document.getElementById('contact-subject').value;
       const message = document.getElementById('contact-message').value;
