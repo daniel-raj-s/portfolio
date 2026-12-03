@@ -3,7 +3,7 @@
 > **Agentic Quality Engineer | AI-Driven Test Automation | Senior SDET**  
 > *I build quality systems that don't just find bugs, they investigate, explain, and fix them.*
 
-[![Live Site](https://img.shields.io/badge/Live%20Portfolio-daniel--raj--s.github.io%2Fportfolio-00f2fe?style=for-the-badge&logo=github)](https://daniel-raj-s.github.io/portfolio/)
+[![Live Site](https://img.shields.io/badge/Live%20Portfolio-danielraj.is--a.dev-00f2fe?style=for-the-badge&logo=github)](https://danielraj.is-a.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub%20Pages-success?style=for-the-badge&logo=githubactions)](https://github.com/daniel-raj-s/portfolio/actions/workflows/static.yml)
 [![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev)
@@ -15,7 +15,7 @@
 
 ## 🌐 Live Website
 
-🔗 **[https://daniel-raj-s.github.io/portfolio/](https://daniel-raj-s.github.io/portfolio/)**
+🔗 **[https://danielraj.is-a.dev/](https://danielraj.is-a.dev/)**
 
 ---
 
