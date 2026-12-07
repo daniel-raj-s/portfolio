@@ -532,7 +532,7 @@ function initTerminal() {
 </div>`,
     resume: () => {
       trackEvent('resume-download', { source: 'cli' });
-      window.open('resume/Daniel_Raj_S_SDET_Resume.pdf', '_blank');
+      window.open('resume/Daniel_Raj_S_SDET_Resume.pdf?v=20261207', '_blank');
       return `<div class="t-block t-success">✓ Opening Daniel_Raj_S_SDET_Resume.pdf...</div>`;
     },
     contact: () => `
@@ -612,7 +612,7 @@ function initCommandPalette() {
     { label: 'View Career Experience (Coursera, Tegna, BNY, TCS)', hint: '#experience', action: () => location.hash = '#experience' },
     { label: 'Explore Technical Skills Arsenal', hint: '#skills', action: () => location.hash = '#skills' },
     { label: 'Open Interactive SDET Console', hint: '#terminal', action: () => location.hash = '#terminal' },
-    { label: 'Download 1-Page ATS Resume PDF', hint: 'PDF', action: () => { trackEvent('resume-download', { source: 'cmdk' }); window.open('resume/Daniel_Raj_S_SDET_Resume.pdf', '_blank'); } },
+    { label: 'Download 1-Page ATS Resume PDF', hint: 'PDF', action: () => { trackEvent('resume-download', { source: 'cmdk' }); window.open('resume/Daniel_Raj_S_SDET_Resume.pdf?v=20261207', '_blank'); } },
     { label: 'Copy Email (danielraj2@outlook.com)', hint: 'Copy', action: () => { navigator.clipboard.writeText('danielraj2@outlook.com').then(() => showToast('Copied email: danielraj2@outlook.com')); } },
     { label: 'Switch Theme (Swiss Light / Obsidian Dark)', hint: 'Theme', action: () => toggleTheme() }
   ];

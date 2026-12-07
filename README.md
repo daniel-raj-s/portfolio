@@ -62,8 +62,7 @@ This repository hosts the source code for my personal portfolio website, enginee
 │   ├── app.js                      # Core interactive engine (theme, simulator, terminal, filters)
 │   └── ...                         # Legacy utility scripts
 ├── resume/
-│   ├── Daniel_Raj_S_SDET_Resume.pdf# Current ATS single-page resume (Source of truth)
-│   └── Resume_Daniel_Raj_S.pdf     # Resume mirror
+│   └── Daniel_Raj_S_SDET_Resume.pdf# Current ATS single-page resume (Source of truth)
 ├── images/                         # Project graphics & SVG illustrations
 ├── index.html                      # Modern portfolio application
 └── README.md                       # Repository documentation
